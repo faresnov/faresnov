@@ -8,17 +8,19 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ---
 
+[Engineering Knowledge Center](https://faresnov.com/knowledge/) · [Live open-source impact](https://faresnov.com/impact)
+
 ## Free Engineering Toolbox
 
 **[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25621783)
 
-Twelve interactive calculators for manufacturing KPIs, quality and SPC I-MR, crossed ANOVA Gage R&R, reliability/MTBF, finite-buffer discrete-event simulation, and more, plus eight editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
+Sixteen interactive calculators for manufacturing KPIs, quality and SPC I-MR, crossed ANOVA Gage R&R, reliability/MTBF, finite-buffer discrete-event simulation, and more, plus twelve editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
 
-## Flagship: Shopfloor Insights v1.1
+## Flagship: Shopfloor Insights v1.2
 
 [![Latest release](https://img.shields.io/github/v/release/faresnov/shopfloor-insights)](https://github.com/faresnov/shopfloor-insights/releases/latest) [![Tests](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml/badge.svg)](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml) [![MIT](https://img.shields.io/badge/license-MIT-176b5b)](https://github.com/faresnov/shopfloor-insights/blob/main/LICENSE)
 
-**Local-first manufacturing engineering workspace.** Four independent modules: test attempts and yield, unit history, I-MR statistical process control, and OEE/downtime from explicit period inputs. Export reproducible summaries, use browser print/PDF, or run offline. No backend or file upload.
+**Local-first manufacturing engineering workspace.** Four independent modules: test attempts and yield, unit history, I-MR statistical process control, and OEE/downtime from explicit period inputs. Map alternate CSV headers and compare baseline observation windows. Export reproducible summaries, use browser print/PDF, or run offline. No backend or file upload.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25621963.svg)](https://doi.org/10.5281/zenodo.25621963)
 
