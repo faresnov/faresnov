@@ -4,17 +4,17 @@
 
 I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family of practical independent open-source tools at the intersection of engineering, test data, automation and research. My projects use independent code and fictional or synthetic examples so engineers can reproduce them without exposing confidential data.
 
-[Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Engineering software hub](https://faresnov.com/engineering)
+[Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Engineering software hub](https://faresnov.com/engineering) · [ORCID](https://orcid.org/0009-0005-3147-0691)
 
 ---
 
 ## Free Engineering Toolbox
 
-**[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25621784)
+**[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25621783)
 
-Eight interactive calculators for OEE, first-pass yield, takt time, line bottleneck modeling, process capability, nominal battery energy, torque tolerance and downtime Pareto, plus six editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
+Twelve interactive calculators for manufacturing KPIs, quality and SPC I-MR, crossed ANOVA Gage R&R, reliability/MTBF, finite-buffer discrete-event simulation, and more, plus eight editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
 
-## Flagship: Shopfloor Insights v1.0
+## Flagship: Shopfloor Insights v1.1
 
 [![Latest release](https://img.shields.io/github/v/release/faresnov/shopfloor-insights)](https://github.com/faresnov/shopfloor-insights/releases/latest) [![Tests](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml/badge.svg)](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml) [![MIT](https://img.shields.io/badge/license-MIT-176b5b)](https://github.com/faresnov/shopfloor-insights/blob/main/LICENSE)
 
