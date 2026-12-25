@@ -20,6 +20,8 @@ Twelve interactive calculators for manufacturing KPIs, quality and SPC I-MR, cro
 
 **Local-first manufacturing engineering workspace.** Four independent modules: test attempts and yield, unit history, I-MR statistical process control, and OEE/downtime from explicit period inputs. Export reproducible summaries, use browser print/PDF, or run offline. No backend or file upload.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25621963.svg)](https://doi.org/10.5281/zenodo.25621963)
+
 **[Try Shopfloor Insights](https://faresnov.com/open-source/shopfloor-app)** · [Source and documentation](https://github.com/faresnov/shopfloor-insights) · [Offline HTML and Windows package](https://github.com/faresnov/shopfloor-insights/releases/latest) · [Quick start](https://github.com/faresnov/shopfloor-insights/blob/main/docs/QUICKSTART.md) · [Help improve it](https://github.com/faresnov/shopfloor-insights/issues)
 
 ## Faresnov Engineering toolkits
