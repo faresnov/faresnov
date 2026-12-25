@@ -22,7 +22,7 @@ Sixteen interactive calculators for manufacturing KPIs, quality and SPC I-MR, cr
 
 **Local-first manufacturing engineering workspace.** Native Excel and CSV imports; test yield, traceability, I-MR, OEE, historical trends, aggregate saved captures, transparent p-chart signals and custom reports. Reproduce three [fictional industrial case studies](https://faresnov.com/open-source/shopfloor-case-studies). Run offline, without a backend or file upload.
 
-Archived v1.2.0: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25622776.svg)](https://doi.org/10.5281/zenodo.25622776). Use the exact v1.3.0 release tag until its DOI is verified.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623737.svg)](https://doi.org/10.5281/zenodo.25623737) · [Cite v1.3.0](https://doi.org/10.5281/zenodo.25623737)
 
 **[Try Shopfloor Insights](https://faresnov.com/open-source/shopfloor-app)** · [Source and documentation](https://github.com/faresnov/shopfloor-insights) · [Offline HTML and Windows package](https://github.com/faresnov/shopfloor-insights/releases/latest) · [Quick start](https://github.com/faresnov/shopfloor-insights/blob/main/docs/QUICKSTART.md) · [Help improve it](https://github.com/faresnov/shopfloor-insights/issues)
 
