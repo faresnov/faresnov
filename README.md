@@ -2,21 +2,21 @@
 
 **Electrical & Computer Engineer | Manufacturing analytics · Energy storage · Industrial automation · Human–machine interfaces**
 
-I build practical open-source tools at the intersection of engineering, test data, automation and research. My projects use independent code and fictional or synthetic examples so engineers can reproduce them without exposing confidential data.
+I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family of practical independent open-source tools at the intersection of engineering, test data, automation and research. My projects use independent code and fictional or synthetic examples so engineers can reproduce them without exposing confidential data.
 
-[Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Open-source project catalog](https://faresnov.com/#open-source)
+[Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Engineering software hub](https://faresnov.com/engineering)
 
 ---
 
-## Flagship: Shopfloor Insights
+## Flagship: Shopfloor Insights v1.0
 
 [![Latest release](https://img.shields.io/github/v/release/faresnov/shopfloor-insights)](https://github.com/faresnov/shopfloor-insights/releases/latest) [![Tests](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml/badge.svg)](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml) [![MIT](https://img.shields.io/badge/license-MIT-176b5b)](https://github.com/faresnov/shopfloor-insights/blob/main/LICENSE)
 
-**Local-first analytics for manufacturing test data.** Import a CSV, inspect first/latest-pass yield, repeated tests, shifts and fault Pareto, then export reproducible reports. The browser dashboard has no backend or file upload.
+**Local-first manufacturing engineering workspace.** Four independent modules: test attempts and yield, unit history, I-MR statistical process control, and OEE/downtime from explicit period inputs. Export reproducible summaries, use browser print/PDF, or run offline. No backend or file upload.
 
-**[Try Shopfloor Insights](https://faresnov.com/open-source/shopfloor-app)** · [Source and documentation](https://github.com/faresnov/shopfloor-insights) · [Download offline HTML](https://github.com/faresnov/shopfloor-insights/releases/latest/download/shopfloor-insights.html) · [Help improve it](https://github.com/faresnov/shopfloor-insights/issues)
+**[Try Shopfloor Insights](https://faresnov.com/open-source/shopfloor-app)** · [Source and documentation](https://github.com/faresnov/shopfloor-insights) · [Offline HTML and Windows package](https://github.com/faresnov/shopfloor-insights/releases/latest) · [Quick start](https://github.com/faresnov/shopfloor-insights/blob/main/docs/QUICKSTART.md) · [Help improve it](https://github.com/faresnov/shopfloor-insights/issues)
 
-## Engineering toolkits
+## Faresnov Engineering toolkits
 
 | Project | What it helps with |
 | --- | --- |
@@ -34,7 +34,7 @@ I build practical open-source tools at the intersection of engineering, test dat
 
 ## Collaborate
 
-Explore the releases and engineering guides in the repositories. I welcome actionable feature ideas, bug reports using invented input, and small documentation or test contributions.
+Explore the releases and engineering guides in the repositories, or visit the [unified software hub](https://faresnov.com/engineering). I welcome actionable feature ideas, bug reports using invented input, and small documentation or test contributions.
 
 All engineering examples are independent and synthetic. These tools are for learning and engineering analysis, not certified equipment control or product-release decisions.
 
