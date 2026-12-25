@@ -8,6 +8,12 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ---
 
+## Free Engineering Toolbox
+
+**[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox)
+
+Eight interactive calculators for OEE, first-pass yield, takt time, line bottleneck modeling, process capability, nominal battery energy, torque tolerance and downtime Pareto, plus six editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
+
 ## Flagship: Shopfloor Insights v1.0
 
 [![Latest release](https://img.shields.io/github/v/release/faresnov/shopfloor-insights)](https://github.com/faresnov/shopfloor-insights/releases/latest) [![Tests](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml/badge.svg)](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml) [![MIT](https://img.shields.io/badge/license-MIT-176b5b)](https://github.com/faresnov/shopfloor-insights/blob/main/LICENSE)
