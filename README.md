@@ -1,10 +1,12 @@
 # Fares Al-Shubeilat
 
-**Electrical & Computer Engineer | Manufacturing analytics · Energy storage · Industrial automation · Human–machine interfaces**
+**Manufacturing Engineer | Industrial automation & controls · LFP battery/ESS validation · Manufacturing analytics · M.S. ECE**
+
+I work across automotive manufacturing, LFP battery and ESS validation, equipment controls, and data-driven process improvement. I hold an M.S. in Electrical & Computer Engineering from Oakland University (3.95/4.00), with published research in haptic human–machine interfaces.
 
 I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family of practical independent open-source tools at the intersection of engineering, test data, automation and research. My projects use independent code and fictional or synthetic examples so engineers can reproduce them without exposing confidential data.
 
-[Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Engineering software hub](https://faresnov.com/engineering) · [ORCID](https://orcid.org/0009-0005-3147-0691)
+[Career & experience](https://faresnov.com/resume) · [Portfolio & research](https://faresnov.com/) · [LinkedIn](https://www.linkedin.com/in/falshubeilat/) · [Engineering software hub](https://faresnov.com/engineering) · [ORCID](https://orcid.org/0009-0005-3147-0691) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=jImpPDgAAAAJ)
 
 ---
 
@@ -12,9 +14,13 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ## Flagship: Shopfloor Insights
 
+[![PyPI](https://img.shields.io/pypi/v/shopfloor-insights)](https://pypi.org/project/shopfloor-insights/)
+
 [![Latest release](https://img.shields.io/github/v/release/faresnov/shopfloor-insights)](https://github.com/faresnov/shopfloor-insights/releases/latest) [![Tests](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml/badge.svg)](https://github.com/faresnov/shopfloor-insights/actions/workflows/tests.yml) [![MIT](https://img.shields.io/badge/license-MIT-176b5b)](https://github.com/faresnov/shopfloor-insights/blob/main/LICENSE)
 
 **Local-first manufacturing engineering workspace.** Native Excel and CSV imports; test yield, traceability, I-MR, OEE, historical trends, aggregate saved captures, transparent p-chart signals and custom reports. Reproduce three [fictional industrial case studies](https://faresnov.com/open-source/shopfloor-case-studies). Run offline, without a backend or file upload.
+
+The CSV CLI is available via `pip install shopfloor-insights`. The [reproducible synthetic benchmark](https://faresnov.com/software/shopfloor-benchmarks) validated 100,000 test attempts and 50,000 distinct units; these are software test results, not production outcomes. [Technical documentation](https://faresnov.com/software/shopfloor-insights-docs).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25633464.svg)](https://doi.org/10.5281/zenodo.25633464) · [Cite v1.3.1](https://doi.org/10.5281/zenodo.25633464)
 
