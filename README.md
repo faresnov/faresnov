@@ -10,7 +10,7 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ## Free Engineering Toolbox
 
-**[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox)
+**[Open the free toolbox](https://faresnov.com/tools/)** · [Source and methodology](https://github.com/faresnov/engineering-toolbox) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25621784)
 
 Eight interactive calculators for OEE, first-pass yield, takt time, line bottleneck modeling, process capability, nominal battery energy, torque tolerance and downtime Pareto, plus six editable worksheets. Browser-local calculations, worked fictional examples, charts and printable results.
 
