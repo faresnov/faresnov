@@ -8,7 +8,7 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ---
 
-[Engineering Knowledge Center](https://faresnov.com/knowledge) · [Live open-source impact](https://faresnov.com/impact)
+[Engineering Knowledge Center](https://faresnov.com/knowledge-center) · [Live open-source impact](https://faresnov.com/impact)
 
 ## Free Engineering Toolbox
 
