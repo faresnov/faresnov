@@ -10,7 +10,7 @@ I build **[Faresnov Engineering](https://faresnov.com/engineering)**, a family o
 
 ---
 
-[Engineering Knowledge Center](https://faresnov.com/knowledge-center) · [Live open-source impact](https://faresnov.com/impact)
+[Engineering Knowledge Center](https://faresnov.com/knowledge-center) · [Free manufacturing Excel templates](https://faresnov.com/tools/engineering-templates) · [Manufacturing test data tutorial](https://faresnov.com/knowledge/manufacturing-test-data) · [Live open-source impact](https://faresnov.com/impact)
 
 ## Flagship: Shopfloor Insights
 
